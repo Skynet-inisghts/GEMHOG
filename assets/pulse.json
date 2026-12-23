@@ -1,13 +1,15 @@
 {
-  "generatedAt": "2026-12-23T09:20:46.099Z",
+  "generatedAt": "2026-12-23T16:50:42.932Z",
   "window": "6h",
-  "launches": 39,
-  "withBuyers": 5,
-  "graded": 5,
+  "launches": 79,
+  "withBuyers": 14,
+  "graded": 14,
   "byGrade": {
-    "SI2": 2,
-    "VS2": 2,
-    "SI1": 1
+    "I1": 1,
+    "SI1": 4,
+    "SI2": 5,
+    "VS2": 3,
+    "I2": 1
   },
-  "vs2plus": 2
+  "vs2plus": 3
 }
